@@ -260,6 +260,12 @@ var APP_DATA = {
           "pitch": 0.05474805041887265,
           "rotation": 0,
           "target": "4-hall"
+        },
+        {
+          "yaw": 3.106249510430988,
+          "pitch": 0.042555804624171856,
+          "rotation": 0,
+          "target": "7-terrasse-2"
         }
       ],
       "infoHotspots": []
